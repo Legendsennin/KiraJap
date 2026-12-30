@@ -1,0 +1,2 @@
+# KiraJap
+Receipt Scanner PWA 
